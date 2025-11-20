@@ -1,0 +1,31 @@
+# Development Environment Configuration
+# Team: david-team-13
+
+# AWS Configuration
+aws_region   = "us-east-1"
+project_name = "lambda-example"
+environment  = "dev"
+ecr_repository_name = "david-team-13-dev"
+image_tag   = ""
+
+# Platform State (for reading landing zone outputs)
+# Note: Dev environment uses a separate state bucket
+platform_state_bucket = "terraform-state-ecs-landingzone-dev"
+platform_state_key    = "ecs-application-landingzone/terraform.tfstate"
+platform_state_region = "us-east-1"
+
+# Application Configuration
+# Uncomment and configure as needed for your application
+# container_image = "public.ecr.aws/docker/library/nginx:latest"
+# container_port  = 80
+# desired_count   = 2
+# cpu             = 256
+# memory          = 512
+
+# Database Configuration
+# db_type = "rds"  # Options: rds, dynamodb, none
+# db_name = "appdb"
+# db_username = "appuser"
+
+# Secrets Configuration
+# secrets_provider = "secretsmanager"  # Options: secretsmanager, ssm
